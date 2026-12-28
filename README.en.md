@@ -26,8 +26,8 @@ uvx mpremote cp matrix.py :matrix.py + cp demos/feuer.py :main.py + reset
 python tools/gui.py
 ```
 
-**More documentation (German):** [technical report](docs/technischer-bericht.md) (design, power, image pipeline, protocols,
-performance) and [case](gehaeuse/README.md) (printing, assembly, measuring the LED spacing).
+**More documentation:** [technical report](docs/en/technical-report.md) (design, power, image pipeline, protocols,
+performance) and [case](gehaeuse/README.md) (German; printing, assembly, measuring the LED spacing).
 
 ## Hardware
 
