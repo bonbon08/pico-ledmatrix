@@ -1,5 +1,7 @@
 # Pico LED-Matrix 16×16
 
+**Deutsch** | [English](README.en.md)
+
 Vier günstige WS2812B-8×8-Matrizen an einem Raspberry Pi Pico, zusammen eine Fläche von 16×16 Pixeln, versorgt nur über USB.
 Dazu gehören 26 Animationen in MicroPython, eine PC-Oberfläche zum Hochladen und Streamen und ein Gehäuse zum 3D-Drucken.
 
